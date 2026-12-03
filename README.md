@@ -73,3 +73,26 @@ Os prompts utilizados, seus objetivos e resultados estão documentados no projet
 ## 9. Autor
 
 Projeto acadêmico desenvolvido para a disciplina de Coding do curso de Análise e Desenvolvimento de Sistemas (ADS) – UNINASSAU.
+
+## 10. Prompts utilizados durante o desenvolvimento
+
+### Prompt 1 — Planejamento do sistema
+**Prompt:** Solicitar auxílio para desenvolver um sistema de gerenciamento de loja em Python, utilizando o terminal e operações CRUD para produtos e clientes.
+
+**Objetivo:** Definir a estrutura inicial do projeto e suas funcionalidades.
+
+**Resultado:** Organização do sistema em módulos, com um arquivo principal e módulos separados para produtos e clientes.
+
+### Prompt 2 — Implementação de validações
+**Prompt:** Solicitar ajuda para implementar validações nos cadastros e alterações de produtos e clientes, evitando códigos duplicados, campos vazios e valores inválidos.
+
+**Objetivo:** Melhorar a segurança e a consistência das informações cadastradas.
+
+**Resultado:** Implementação de verificações de campos obrigatórios, códigos duplicados, valores numéricos e valores negativos.
+
+### Prompt 3 — Organização e integração dos módulos
+**Prompt:** Solicitar explicações sobre como integrar os módulos Python ao arquivo principal, utilizando importações e funções.
+
+**Objetivo:** Compreender a comunicação entre `main.py`, `produtos.py` e `clientes.py`.
+
+**Resultado:** Integração dos módulos por meio de importações e chamadas de funções, permitindo acessar as operações pelo menu principal.
