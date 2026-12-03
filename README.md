@@ -1,4 +1,16 @@
-## Funcionalidades do sistema
+# Sistema de Gerenciamento de Loja
+
+## 1. Descrição do projeto
+
+O Sistema de Gerenciamento de Loja é um programa desenvolvido em Python para auxiliar no gerenciamento de produtos e clientes de uma loja.
+
+O sistema funciona exclusivamente pelo terminal, permitindo que o usuário realize operações de cadastro, consulta, alteração e exclusão de informações.
+
+## 2. Objetivo
+
+O objetivo do projeto é aplicar conceitos fundamentais de programação em Python, como funções, módulos, listas, estruturas condicionais, validações e organização de código.
+
+## 3. Funcionalidades do sistema
 
 ### Gerenciamento de produtos
 - Cadastrar produtos.
@@ -17,3 +29,47 @@
 - Verificar campos obrigatórios.
 - Validar valores numéricos.
 - Impedir valores negativos.
+
+## 4. Tecnologias utilizadas
+
+- Python 3.
+- Git.
+- GitHub.
+
+## 5. Organização dos arquivos
+
+- `main.py`: arquivo principal, responsável por apresentar o menu e direcionar o usuário às funcionalidades.
+- `produtos.py`: módulo responsável pelo gerenciamento de produtos.
+- `clientes.py`: módulo responsável pelo gerenciamento de clientes.
+
+## 6. Como executar o projeto
+
+1. Instale o Python 3.
+2. Abra a pasta do projeto no terminal.
+3. Execute o comando:
+
+```bash
+python main.py
+```
+
+No Windows, caso necessário, utilize:
+
+```bash
+py main.py
+```
+
+## 7. Armazenamento de dados
+
+Os dados são armazenados temporariamente em listas Python, permanecendo disponíveis durante a execução do programa.
+
+Ao encerrar o sistema, os dados cadastrados são perdidos, conforme a proposta do projeto e do professor.
+
+## 8. Utilização de Inteligência Artificial
+
+Durante o desenvolvimento, foram utilizadas ferramentas de inteligência artificial como apoio para compreender conceitos, desenvolver funcionalidades, implementar validações e organizar o código.
+
+Os prompts utilizados, seus objetivos e resultados estão documentados no projeto.
+
+## 9. Autor
+
+Projeto acadêmico desenvolvido para a disciplina de Coding do curso de Análise e Desenvolvimento de Sistemas (ADS) – UNINASSAU.
